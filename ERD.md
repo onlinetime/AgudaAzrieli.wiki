@@ -1,1 +1,1 @@
-[gudaERD.pdf](https://github.com/user-attachments/files/19941018/gudaERD.pdf)
+![image](https://github.com/user-attachments/assets/41164e2a-ee46-47fd-861d-1e69688f1ea6)
